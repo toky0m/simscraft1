@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "simscraft",
+  "version": "${version}",
+  "name": "SimsCraft",
+  "description": "Жизнь как в симуляторе: потребности, навыки, карьера, отношения и полиция.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.simscraft.SimsCraft"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
